@@ -1,0 +1,129 @@
+{
+    "program_latihan": {
+    "judul": "Program Latihan Total Body ",
+    "tujuan": "Disusun untuk latihan kekuatan otot secara menyeluruh ",
+    "kategori_latihan": [
+    {
+        "kategori": "Latihan Ekstremitas Atas ",
+        "dosis_latihan": "3 set x 10 sampai 12 repetisi tiap gerakan, istirahat 60 sampai 90 detik antar set ",
+        "daftar_gerakan": [
+        {
+        "nama": "Push-up ",
+        "cara_melakukan": "Posisi badan lurus seperti papan, tangan selebar bahu, turunkan dada mendekati lantai lalu dorong kembali ke atas.",
+        "prime_mover": "Pectoralis major (otot dada), Triceps brachii (trisep), Anterior deltoid (bahu depan).",
+        "sinergis_dan_stabilizer": "Serratus anterior, Rectus abdominis dan core secara umum untuk menjaga badan tetap lurus."
+        },
+        {
+        "nama": "Pull-up atau Lat Pulldown ",
+        "cara_melakukan": "Menarik tubuh ke atas hingga dagu melewati palang, atau menarik beban dari atas kepala ke dada menggunakan mesin.",
+        "prime_mover": "Latissimus dorsi (otot sayap punggung).",
+        "sinergis": "Biceps brachii, Rhomboids, Middle trapezius.",
+        "stabilizer": "Otot perut dan punggung bawah untuk menjaga tubuh tidak berayun."
+        },
+        {
+        "nama": "Shoulder Press ",
+        "cara_melakukan": "Mendorong dumbbell atau barbell dari posisi setinggi bahu ke atas kepala.",
+        "prime_mover": "Deltoid bagian anterior dan medial (bahu).",
+        "sinergis": "Triceps brachii, Upper trapezius.",
+        "stabilizer": "Core dan otot rotator cuff untuk menjaga sendi bahu tetap stabil."
+        },
+        {
+        "nama": "Bent-over Row ",
+        "cara_melakukan": "Badan dibungkukkan sekitar 45 derajat, menarik beban dari bawah ke arah perut bagian atas.",
+        "prime_mover": "Latissimus dorsi, Rhomboids.",
+        "sinergis": "Posterior deltoid, Biceps brachii.",
+        "stabilizer": "Erector spinae untuk menjaga punggung tetap dalam posisi netral."
+        },
+        {
+        "nama": "Bicep Curl dan Triceps Extension ",
+        "cara_melakukan": "Curl menekuk siku mengangkat beban ke arah bahu, sedangkan triceps extension meluruskan siku mendorong beban menjauh dari tubuh.",
+        "prime_mover_bicep_curl": "Biceps brachii sebagai prime mover, dibantu Brachialis dan Brachioradialis.",
+        "prime_mover_triceps_extension": "Triceps brachii sebagai prime mover, satu-satunya otot besar di gerakan ini."
+        }
+        ]
+    },
+    {
+        "kategori": "Latihan Ekstremitas Bawah ",
+        "dosis_latihan": "3 set x 10 sampai 15 repetisi tiap gerakan, istirahat 60 sampai 90 detik antar set ",
+        "daftar_gerakan": [
+        {
+        "nama": "Squat ",
+        "cara_melakukan": "Posisi kaki selebar bahu, tekuk lutut dan pinggul seperti hendak duduk, lalu kembali berdiri.",
+        "prime_mover": "Quadriceps femoris (paha depan), Gluteus maximus (bokong).",
+        "sinergis": "Hamstrings, Adductor magnus.",
+        "stabilizer": "Core dan Erector spinae untuk menjaga tulang belakang tetap netral."
+        },
+        {
+        "nama": "Lunges ",
+        "cara_melakukan": "Melangkah satu kaki ke depan lalu menekuk kedua lutut hingga membentuk sudut 90 derajat, kemudian kembali berdiri.",
+        "prime_mover": "Quadriceps femoris, Gluteus maximus.",
+        "sinergis": "Hamstrings.",
+        "stabilizer": "Gluteus medius berperan penting menjaga keseimbangan pinggul karena gerakan ini unilateral atau satu sisi."
+        },
+        {
+        "nama": "Romanian Deadlift ",
+        "cara_melakukan": "Menekuk pinggul dengan lutut sedikit ditekuk, menurunkan beban menyusuri tungkai depan, lalu kembali berdiri tegak.",
+        "prime_mover": "Hamstrings (Biceps femoris, Semitendinosus, Semimembranosus), Gluteus maximus.",
+        "sinergis": "Adductor magnus.",
+        "stabilizer": "Erector spinae menjaga punggung tetap lurus sepanjang gerakan."
+        },
+        {
+        "nama": "Calf Raise ",
+        "cara_melakukan": "Berdiri lalu mengangkat tumit setinggi mungkin sehingga bertumpu pada ujung kaki.",
+        "prime_mover": "Gastrocnemius dan Soleus (betis)."
+        },
+        {
+        "nama": "Hip Thrust ",
+        "cara_melakukan": "Punggung atas bersandar di bangku, mengangkat pinggul ke atas hingga badan membentuk garis lurus dari bahu sampai lutut.",
+        "prime_mover": "Gluteus maximus.",
+        "sinergis": "Hamstrings."
+        }
+        ]
+    },
+    {
+        "kategori": "Latihan Otot Perut (Core) ",
+        "dosis_latihan": "3 set x 12 sampai 15 repetisi, atau untuk plank ditahan 20 sampai 40 detik per set ",
+        "daftar_gerakan": [
+        {
+        "nama": "Plank ",
+        "cara_melakukan": "Menahan posisi badan lurus bertumpu pada lengan bawah dan ujung kaki selama beberapa detik.",
+        "prime_mover": "Transversus abdominis (otot perut terdalam yang menstabilkan inti tubuh).",
+        "sinergis": "Rectus abdominis, Obliques internal dan eksternal.",
+        "stabilizer": "Erector spinae dan Gluteus maximus ikut menjaga posisi pinggul tidak turun."
+        },
+        {
+        "nama": "Crunch ",
+        "cara_melakukan": "Berbaring, lutut ditekuk, mengangkat bahu dan punggung atas dari lantai dengan menekuk batang tubuh.",
+        "prime_mover": "Rectus abdominis, terutama bagian atas."
+        },
+        {
+        "nama": "Leg Raise ",
+        "cara_melakukan": "Berbaring telentang, mengangkat kedua kaki lurus ke atas tanpa menekuk lutut.",
+        "prime_mover": "Rectus abdominis bagian bawah.",
+        "sinergis": "Hip flexors atau Iliopsoas turut bekerja cukup besar di gerakan ini."
+        },
+        {
+        "nama": "Russian Twist ",
+        "cara_melakukan": "Duduk dengan badan sedikit dicondongkan ke belakang, memutar batang tubuh ke kanan dan kiri secara bergantian.",
+        "prime_mover": "Obliques internal dan eksternal.",
+        "sinergis": "Rectus abdominis."
+        },
+        {
+        "nama": "Dead Bug ",
+        "cara_melakukan": "Berbaring telentang, mengangkat lengan dan kaki berlawanan secara bersamaan sambil menjaga punggung bawah tetap menempel ke lantai[cite: 87, 88].",
+        "prime_mover": "Transversus abdominis dan Rectus abdominis berfungsi sebagai anti-ekstensi, menjaga tulang belakang tidak melengkung saat anggota gerak bergerak."
+        }
+        ]
+    }
+    ],
+    "jadwal_mingguan_sederhana": {
+    "Senin": "Ekstremitas Atas ",
+    "Selasa": "Istirahat atau kardio ringan ",
+    "Rabu": "Ekstremitas Bawah ",
+    "Kamis": "Istirahat atau kardio ringan ",
+    "Jumat": "Otot Perut atau Full Body ",
+    "Sabtu": "Opsional, latihan ringan ",
+    "Minggu": "Istirahat total "
+    }
+    }
+}
